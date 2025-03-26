@@ -34,6 +34,6 @@ import App from './components/App.vue'
 createApp(App).mount('#vue-app')
 ```
 
-4. Implementation and test
+### 4. Implementation and test
 Create a routed view in symfony and run `npm run watch` to test 
  
