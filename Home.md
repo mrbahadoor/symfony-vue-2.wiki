@@ -35,5 +35,5 @@ createApp(App).mount('#vue-app')
 ```
 
 ### 4. Implementation and test
-Create a routed view in symfony and run `npm run watch` to test 
+run `npm run watch` to test 
  
